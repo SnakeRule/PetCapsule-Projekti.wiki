@@ -110,6 +110,8 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
   *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
+* [Ostotapahtumapolku, Jarno](https://www.lucidchart.com/publicSegments/view/2ddb4de6-3334-4a86-8da6-9022c43d5cab/image.png)
+
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
