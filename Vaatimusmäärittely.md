@@ -140,6 +140,10 @@ ohjelmiston osa-alueita/lohkoja?
 
 ![Jarno](https://www.lucidchart.com/publicSegments/view/2ddb4de6-3334-4a86-8da6-9022c43d5cab/image.png)
 
+### Asiakaspolku Lisälaitteen käyttö asiakasprofiili 1 näkökulmasta
+
+![JarnoLisäLaite](https://www.lucidchart.com/publicSegments/view/a96295ef-5323-40f3-91a8-37cac2c3ba60/image.png)
+
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
