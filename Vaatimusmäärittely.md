@@ -149,7 +149,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku Laitteen valvonta asiakasprofiili 1 näkökulmasta
 
-![JarnoValvonta](https://www.lucidchart.com/publicSegments/view/35bb5342-d4f0-46e3-bcd9-5ba76d27c572/image.png)
+![https://www.lucidchart.com/publicSegments/view/35bb5342-d4f0-46e3-bcd9-5ba76d27c572/image.png](JarnoValvonta)
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
