@@ -145,7 +145,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku Lisälaitteen käyttö asiakasprofiili 1 näkökulmasta
 
-![JarnoLisäLaite](https://www.lucidchart.com/publicSegments/view/35bb5342-d4f0-46e3-bcd9-5ba76d27c572/image.png)
+![https://www.lucidchart.com/publicSegments/view/35bb5342-d4f0-46e3-bcd9-5ba76d27c572/image.png](JarnoLisäLaite)
 
 ### Asiakaspolku Laitteen valvonta asiakasprofiili 1 näkökulmasta
 
