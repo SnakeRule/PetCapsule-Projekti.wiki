@@ -1,1 +1,0 @@
-![Use Case 2](https://www.lucidchart.com/publicSegments/view/d47ae7cb-39b9-4a66-bc1c-141eb84a3c7c/image.png)
