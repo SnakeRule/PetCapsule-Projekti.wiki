@@ -1,3 +1,3 @@
 Welcome to the PetCapsule-Projekti wiki!
 
-Tähän tulee jotain tulevaisuudessa
+Tästä vaatimusmäärittelyyn[vaatimusmäärittely]
