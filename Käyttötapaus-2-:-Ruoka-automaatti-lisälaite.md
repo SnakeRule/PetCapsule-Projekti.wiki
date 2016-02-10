@@ -1,6 +1,6 @@
 ![Use Case 2](https://www.lucidchart.com/publicSegments/view/d47ae7cb-39b9-4a66-bc1c-141eb84a3c7c/image.png)
 
-Laatija Jere Valtanen.
+**Laatija Jere Valtanen.**
 
 10.2 / Versio 1
 Prosessin kuvaus
@@ -27,7 +27,8 @@ Käyttäjä pääsee sovelluksessa herkkulisälaite -välilehdelle
 Välilehdellä käydään 0-10 kertaa päivässä
 
 ===================================================================================================
-Laatija Jere Valtanen.
+
+**Laatija Jere Valtanen.**
 
 10.2 / Versio 1
 Prosessin kuvaus
@@ -57,7 +58,8 @@ Käyttäjä näkee kuinka paljon herkkuja lisälaitteen säiliössä on jäljell
 Herkkujen määrä tarkastetaan 0-10 kertaa päivässä
 
 ===================================================================================================
-Laatija Jere Valtanen.
+
+**Laatija Jere Valtanen.**
 
 10.2 / Versio 1
 Prosessin kuvaus
