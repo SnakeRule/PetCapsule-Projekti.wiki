@@ -9,22 +9,21 @@ Petcapsule sovelluksen herkkulisälaite -välilehden käyttö
 rooli 1 Käyttäjä (Profiili1)
 rooli 2 Observation unit (OBU)
 
-Esitiedot/ehdot
+**Esitiedot/ehdot**
 Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule yksikkönsä ja asentanut siihen herkkuautomaatti -lisälaitteen. Käyttäjä on kirjautunut PetCapsule palveluun verkkosivuilta tai mobiililaitteesta
 
 1. Käyttäjä valitsee sovelluksesta herkkulisälaite -välilehden
 2. Käyttäjä saa eteensä näytön, josta löytyy herkkujen määrä sekä herkun antonäppäin
 
-Poikkeukset
-
-P1
+**Poikkeukset**
+_P1_
 Käyttäjä valitsee väärän välilehden ja joutuu palaamaan taaksepäin.
 
 
-Lopputulos
+**Lopputulos**
 Käyttäjä pääsee sovelluksessa herkkulisälaite -välilehdelle
 
-Käyttötiheys 
+**Käyttötiheys **
 Välilehdellä käydään 0-10 kertaa päivässä
 
 ===================================================================================================
@@ -37,7 +36,7 @@ Petcapsule herkkulisälaitteen herkkujen määärän tarkistus
 rooli 1 Käyttäjä (Profiili1)
 rooli 2 Observation unit (OBU)
 
-Esitiedot/ehdot
+**Esitiedot/ehdot**
 Kuvataan käyttötapauksen esiehdot
 Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule yksikkönsä ja asentanut siihen herkkuautomaatti -lisälaitteen. Käyttäjä on kirjautunut PetCapsule palveluun verkkosivuilta tai mobiililaitteesta. Käyttäjä on PetCapsule sovelluksen herkkulisälaite -välilehdessä.
 
@@ -46,16 +45,15 @@ Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule y
 3. OBU saa herkkujen määrän painona herkkusäiliöstä
 4. OBU ilmoittaa herkkujen määrän käyttäjälle
 
-Poikkeukset
-
-P1
+**Poikkeukset**
+_P1_
 Herkkulisälaitteen säiliöstä ovat loppuneet herkut.
 
 
-Lopputulos
+**Lopputulos**
 Käyttäjä näkee kuinka paljon herkkuja lisälaitteen säiliössä on jäljellä.
 
-Käyttötiheys 
+**Käyttötiheys**
 Herkkujen määrä tarkastetaan 0-10 kertaa päivässä
 
 ===================================================================================================
@@ -68,7 +66,7 @@ Herkun anto PetCapsule herkkulisälaitteella
 rooli 1 Käyttäjä (Profiili1)
 rooli 2 Observation unit (OBU)
 
-Esitiedot/ehdot
+**Esitiedot/ehdot**
 Kuvataan käyttötapauksen esiehdot
 Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule yksikkönsä ja asentanut siihen herkkuautomaatti -lisälaitteen. Käyttäjä on kirjautunut PetCapsule palveluun verkkosivuilta tai mobiililaitteesta. Käyttäjä on PetCapsule sovelluksen herkkulisälaite -välilehdessä. Herkkusäiliössä on herkkuja.
 
@@ -78,17 +76,16 @@ Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule y
 4. Palvelin lähettää OBUlle komennon antaa herkku
 5. OBU käskee herkkulisälaitetta antamaan herkun
 
-Poikkeukset
-
-P1
+**Poikkeukset**
+_P1_
 Herkkulisälaitteen säiliöstä ovat loppuneet herkut.
-P2
+_P2_
 Herkkusäilien suuaukko tukkeutuu.
-P3
+_P3_
 Käyttäjä määrittää epähuomiossa liian suuren määrän annettavia herkkuja
 
-Lopputulos
+**Lopputulos**
 Herkkulisälaite antaa lemmikille herkkuja määritellyn määrän
 
-Käyttötiheys 
+**Käyttötiheys **
 Herkkuja annetaan 0-10 kertaa päivässä
