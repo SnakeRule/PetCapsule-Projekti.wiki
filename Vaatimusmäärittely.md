@@ -9,7 +9,7 @@ Dokumentin versionumero 1.00
 
 ### Materiaalin luokittelu
 
-Salattu
+Julkinen
 
 ### Oikeudet
 
