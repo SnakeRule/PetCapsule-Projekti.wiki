@@ -1,5 +1,5 @@
 
-![](https://www.lucidchart.com/publicSegments/view/6afcac20-474c-4ecf-83ae-b4f09c9da708/image.png
+![](https://www.lucidchart.com/publicSegments/view/6afcac20-474c-4ecf-83ae-b4f09c9da708/image.png)
 
 ###Laatija Lauri Moilanen
 
