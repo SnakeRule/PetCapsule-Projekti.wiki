@@ -12,6 +12,7 @@ Rooli 2 Observation unit (OBU)
 **Esitiedot/ehdot** Käyttäjällä on käytössään PetCapsule yksikkö ja sen PetKEY -avain sekä verkkoyhteys ja tietokone.
 
 **Käytön kuvaus** 
+
 1. Käyttäjä painaa PetCapsule -verkkosivun vasemmassa ylälaidassa näkyvää "Reksiteröidy" -nappia. 
 2. Käyttäjä saa eteensä lomakkeen, johon käyttäjä täyttää omat tietonsa. 
 3. Käyttäjä saa sähköpostiin vahvistuslinkin, jota painamalla rekisteröityminen suoritetaan loppuun.
