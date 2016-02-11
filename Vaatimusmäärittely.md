@@ -3,8 +3,7 @@
 
 # Dokumentista
 
-Elävä dokumentti
-
+Elävä dokumentti, muokataan kurssin edetessä.
 
 
 ## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
