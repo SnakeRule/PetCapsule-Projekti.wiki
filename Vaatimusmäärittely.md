@@ -3,7 +3,7 @@
 
 # Dokumentista
 
-"Elävä dokumentti
+Elävä dokumentti
 
 
 
@@ -26,71 +26,30 @@ Sisältää PetCapsule-kurssin vaatimusmäärittelyn.
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+Dokumentissa kuvataan PetCapsule-ohjelmiston ja laitteen vaatimusmäärittelyjä.
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Tuote/palvelukuvaus
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+PetCapsule on eläinboksi millä on monia eri ominaisuuksia.
+TODO: explain this
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+TBD
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+TBD
 
 ### Aikataulu
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
+TBD
 
-| Etappi | Alkaa | Loppuu | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+### Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
-
-
-### Sidosryhmät (Stakeholders)
-
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-
-Sidosryhmät (esimerkkejä)
-
-* [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
-
-Tunnistetut asiakasprofiilit 
+### Tunnistetut asiakasprofiilit 
 
 ## Asiakasprofiilit (Customer Profiles)
-
-Esimerkkejä! korvatkaa
-
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
   * [Linkki asiakasprofiiliin 1](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-1)
   * [Linkki asiakasprofiiliin 2](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-2)
@@ -102,13 +61,15 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
   * [Linkki asiakasprofiiliin 8](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-8)
   * [Linkki asiakasprofiiliin 9](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-9)
 
+### Sidosryhmät (Stakeholders)
+
 ## Sidosryhmäkartta (Stakeholder map)
 
 ![](https://www.lucidchart.com/publicSegments/view/aa0753af-0223-49e0-87cd-1c2961605aee/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
-![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
+Soon™
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
@@ -137,10 +98,7 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
+### Asiakaspolku käytöönotto asiakasprofiili_1 näkökulmasta
 
 ![Jarno](https://www.lucidchart.com/publicSegments/view/2ddb4de6-3334-4a86-8da6-9022c43d5cab/image.png)
 
@@ -151,17 +109,6 @@ ohjelmiston osa-alueita/lohkoja?
 ### Asiakaspolku Laitteen valvonta asiakasprofiili 1 näkökulmasta
 
 ![JarnoValvonta](https://www.lucidchart.com/publicSegments/view/48620ecb-17e4-472c-abf1-88c79a6538b8/image.png)
-
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
@@ -203,11 +150,16 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
+### Käyttötapaus 1-1
 
-### Käyttötapaus 1
+   * [Rekisteröityminen verkkosivuilla](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.1:-Rekister%C3%B6ityminen-verkkosivuilla)
 
-   * [Rekisteröityminen](Rekisteröityminen)
+### Käyttötapaus 1-2
+
+*[Rekisteröityminen puhelinsovelluksessa](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.2:-Rekister%C3%B6ityminen-puhelinsovelluksessa)
+
+### Käyttötapaus 1-3
+*[Käyttäjän tietojen asettaminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.3:-K%C3%A4ytt%C3%A4j%C3%A4n-tietojen-asettaminen)
 
 ### Käyttötapaus 2-1
 
@@ -223,13 +175,13 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 3-1
 
-[Valvonnan käynnistäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Valvonnan-k%C3%A4ynnist%C3%A4minen)
+*[Valvonnan käynnistäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Valvonnan-k%C3%A4ynnist%C3%A4minen)
 
 ### Käyttötapaus 3-2
-[Viesti valvonnalta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Viesti-valvonnalta)
+*[Viesti valvonnalta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Viesti-valvonnalta)
 
 ### Käyttötapaus 3-3
-[Valvonnan asetusten määrittäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.3-Valvonnan-asetusten-m%C3%A4%C3%A4ritt%C3%A4minen)
+*[Valvonnan asetusten määrittäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.3-Valvonnan-asetusten-m%C3%A4%C3%A4ritt%C3%A4minen)
 
 ## Riskit  (Risks)
 
