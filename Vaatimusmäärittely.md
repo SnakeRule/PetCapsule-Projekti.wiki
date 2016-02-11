@@ -225,6 +225,16 @@ ohjelmiston osa-alueita/lohkoja?
 
    * [Herkun anto PetCapsule herkkulisälaitteella](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.3-:-Herkun-anto-PetCapsule-herkkulis%C3%A4laitteella)
 
+### Käyttötapaus 3-1
+
+[Valvonnan käynnistäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Valvonnan-k%C3%A4ynnist%C3%A4minen)
+
+### Käyttötapaus 3-2
+[Viesti valvonnalta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Viesti-valvonnalta)
+
+### Käyttötapaus 3-3
+[Valvonnan asetusten määrittäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.3-Valvonnan-asetusten-m%C3%A4%C3%A4ritt%C3%A4minen)
+
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
