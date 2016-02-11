@@ -150,6 +150,50 @@ ohjelmiston osa-alueita/lohkoja?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
+  * **Puhelinsovellus**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+  * **Verkkosivut**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+  * **Videopuhelu**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+  * **Lisälaite(herkkuautomaatti)**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+  * **Tietokanta**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+  * **Ruoka/juoma-automaatti**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+  * **OBU(kamera,etc)**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+  * **Yksikön runko**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+  * **Asennus/käyttöohjeet**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
 
 ## Riskit  (Risks)
 
