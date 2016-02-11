@@ -13,6 +13,8 @@ rooli 2 Observation unit (OBU)
 Kuvataan käyttötapauksen esiehdot
 Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule yksikkönsä ja asentanut siihen herkkuautomaatti -lisälaitteen. Käyttäjä on kirjautunut PetCapsule palveluun verkkosivuilta tai mobiililaitteesta. Käyttäjä on PetCapsule sovelluksen herkkulisälaite -välilehdessä. Herkkusäiliössä on herkkuja.
 
+**Käytön kuvaus**
+
 1. Käyttäjä valitsee sovelluksesta "Anna herkku" painikkeen
 2. Palvelin avaa ikkunan jossa määritetään annettavien herkkujen määrä
 3. Käyttäjä määrittää annettujen herkkujen määrän
