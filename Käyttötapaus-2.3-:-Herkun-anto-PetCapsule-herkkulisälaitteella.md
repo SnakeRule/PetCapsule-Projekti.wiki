@@ -32,5 +32,5 @@ Käyttäjä määrittää epähuomiossa liian suuren määrän annettavia herkku
 **Lopputulos**
 Herkkulisälaite antaa lemmikille herkkuja määritellyn määrän
 
-**Käyttötiheys **
+**Käyttötiheys**
 Herkkuja annetaan 0-10 kertaa päivässä
