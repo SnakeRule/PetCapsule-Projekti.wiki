@@ -145,6 +145,11 @@ ohjelmiston osa-alueita/lohkoja?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
+  * **Pilvipalvelin**
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
 
 ## Riskit  (Risks)
 
