@@ -110,7 +110,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2-2
 
-   * [Petcapsule herkkulisälaitteen herkkujen määrän tarkastus](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.2-:-Petcapsule-herkkulis%C3%A4laitteen-herkkujen-m%C3%A4%C3%A4%C3%A4r%C3%A4n-tarkistus) [Sekvenssikaavio käyttötapauksesta](https://www.lucidchart.com/publicSegments/view/b8bf6d32-c7a0-43c7-a085-97df72465d72/image.png)
+   * [Petcapsule herkkulisälaitteen herkkujen määrän tarkastus](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.2-:-Petcapsule-herkkulis%C3%A4laitteen-herkkujen-m%C3%A4%C3%A4%C3%A4r%C3%A4n-tarkistus) [Sekvenssikaavio käyttötapauksesta] * (https://www.lucidchart.com/publicSegments/view/b8bf6d32-c7a0-43c7-a085-97df72465d72/image.png)
 
 ### Käyttötapaus 2-3
 
