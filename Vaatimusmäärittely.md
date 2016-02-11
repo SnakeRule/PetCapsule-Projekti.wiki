@@ -3,29 +3,25 @@
 
 # Dokumentista
 
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan
+"Elävä dokumentti
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 1.00
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Salattu
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
-
-
+Tiia Aarnio, Lauri Moilanen, Jere Valtanen voivat muokata dokumenttia.
 
 ## Sisältö
 
-Sisällysluettelo ?
+Sisältää PetCapsule-kurssin vaatimusmäärittelyn.
 
 
 ## Johdatus
