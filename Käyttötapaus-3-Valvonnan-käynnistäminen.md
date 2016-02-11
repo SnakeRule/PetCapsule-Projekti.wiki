@@ -27,5 +27,5 @@ Käyttäjä näkee videokuvaa omasta petcapsulestaan.
 
 ## Käyttötiheys
 
-Käyttäjän valinnan mukaan, 24/7 tai kerran viikossa, ihan sama 
+Käyttäjän valinnan mukaan, 24/7 tai kerran viikossa, tai aina kun laite ilmoittaa, ihan sama
 
