@@ -28,4 +28,4 @@ Käyttäjä saa ilmoituksia valvonnalta haluamistaan asioista haluamina aikoina.
 
 ### Käyttötiheys	
 
-Riippuu asetuksista, 0-1000 kertaa päivässä.
+Aina kun käyttäjä haluaa muuttaa asetuksia.
