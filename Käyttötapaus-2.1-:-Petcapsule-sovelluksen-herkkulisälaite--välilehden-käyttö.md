@@ -4,7 +4,7 @@ Laatija Jere Valtanen.
 
 10.2 / Versio 1
 
-Petcapsule sovelluksen herkkulisälaite -välilehden käyttö
+**Petcapsule sovelluksen herkkulisälaite -välilehden käyttö**
 
 Rooli 1 Käyttäjä (Profiili1) 
 Rooli 2 Observation unit (OBU)
