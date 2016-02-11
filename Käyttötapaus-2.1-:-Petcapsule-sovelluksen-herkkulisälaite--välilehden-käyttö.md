@@ -17,10 +17,10 @@ Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule y
 1. Käyttäjä valitsee sovelluksesta herkkulisälaite -välilehden
 2. Käyttäjä saa eteensä näytön, josta löytyy herkkujen määrä sekä herkun antonäppäin
 
-**Poikkeukset **
+**Poikkeukset**
 P1 Käyttäjä valitsee väärän välilehden ja joutuu palaamaan taaksepäin.
 
-**Lopputulos **
+**Lopputulos**
 Käyttäjä pääsee sovelluksessa herkkulisälaite -välilehdelle
 
 **Käyttötiheys** Välilehdellä käydään 0-10 kertaa päivässä
