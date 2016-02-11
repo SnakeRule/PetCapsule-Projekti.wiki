@@ -101,13 +101,45 @@ ohjelmiston osa-alueita/lohkoja?
 
 ![Jarno](https://www.lucidchart.com/publicSegments/view/2ddb4de6-3334-4a86-8da6-9022c43d5cab/image.png)
 
+### Käyttötapaus 1-1
+
+   * [Rekisteröityminen verkkosivuilla](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.1:-Rekister%C3%B6ityminen-verkkosivuilla)
+
+### Käyttötapaus 1-2
+
+* [Rekisteröityminen puhelinsovelluksessa](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.2:-Rekister%C3%B6ityminen-puhelinsovelluksessa)
+
+### Käyttötapaus 1-3
+* [Käyttäjän tietojen asettaminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.3:-K%C3%A4ytt%C3%A4j%C3%A4n-tietojen-asettaminen)
+
+
 ### Asiakaspolku Lisälaitteen käyttö asiakasprofiili 1 näkökulmasta
 
 ![JarnoLisäLaite](https://www.lucidchart.com/publicSegments/view/c962544f-3dba-48e0-91eb-25b40d4b1bd6/image.png)
+### Käyttötapaus 2-1
+
+   * [Petcapsule sovelluksen herkkulisälaite -välilehden käyttö](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.1-:-Petcapsule-sovelluksen-herkkulis%C3%A4laite--v%C3%A4lilehden-k%C3%A4ytt%C3%B6)
+
+### Käyttötapaus 2-2
+
+   * [Petcapsule herkkulisälaitteen herkkujen määrän tarkastus](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.2-:-Petcapsule-herkkulis%C3%A4laitteen-herkkujen-m%C3%A4%C3%A4%C3%A4r%C3%A4n-tarkistus)
+
+### Käyttötapaus 2-3
+
+   * [Herkun anto PetCapsule herkkulisälaitteella](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.3-:-Herkun-anto-PetCapsule-herkkulis%C3%A4laitteella)
 
 ### Asiakaspolku Laitteen valvonta asiakasprofiili 1 näkökulmasta
 
 ![JarnoValvonta](https://www.lucidchart.com/publicSegments/view/48620ecb-17e4-472c-abf1-88c79a6538b8/image.png)
+### Käyttötapaus 3-1
+
+* [Valvonnan käynnistäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Valvonnan-k%C3%A4ynnist%C3%A4minen)
+
+### Käyttötapaus 3-2
+* [Viesti valvonnalta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Viesti-valvonnalta)
+
+### Käyttötapaus 3-3
+* [Valvonnan asetusten määrittäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.3-Valvonnan-asetusten-m%C3%A4%C3%A4ritt%C3%A4minen)
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
@@ -148,39 +180,6 @@ ohjelmiston osa-alueita/lohkoja?
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
-
-### Käyttötapaus 1-1
-
-   * [Rekisteröityminen verkkosivuilla](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.1:-Rekister%C3%B6ityminen-verkkosivuilla)
-
-### Käyttötapaus 1-2
-
-* [Rekisteröityminen puhelinsovelluksessa](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.2:-Rekister%C3%B6ityminen-puhelinsovelluksessa)
-
-### Käyttötapaus 1-3
-* [Käyttäjän tietojen asettaminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.3:-K%C3%A4ytt%C3%A4j%C3%A4n-tietojen-asettaminen)
-
-### Käyttötapaus 2-1
-
-   * [Petcapsule sovelluksen herkkulisälaite -välilehden käyttö](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.1-:-Petcapsule-sovelluksen-herkkulis%C3%A4laite--v%C3%A4lilehden-k%C3%A4ytt%C3%B6)
-
-### Käyttötapaus 2-2
-
-   * [Petcapsule herkkulisälaitteen herkkujen määrän tarkastus](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.2-:-Petcapsule-herkkulis%C3%A4laitteen-herkkujen-m%C3%A4%C3%A4%C3%A4r%C3%A4n-tarkistus)
-
-### Käyttötapaus 2-3
-
-   * [Herkun anto PetCapsule herkkulisälaitteella](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.3-:-Herkun-anto-PetCapsule-herkkulis%C3%A4laitteella)
-
-### Käyttötapaus 3-1
-
-* [Valvonnan käynnistäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Valvonnan-k%C3%A4ynnist%C3%A4minen)
-
-### Käyttötapaus 3-2
-* [Viesti valvonnalta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Viesti-valvonnalta)
-
-### Käyttötapaus 3-3
-* [Valvonnan asetusten määrittäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.3-Valvonnan-asetusten-m%C3%A4%C3%A4ritt%C3%A4minen)
 
 ## Riskit  (Risks)
 
