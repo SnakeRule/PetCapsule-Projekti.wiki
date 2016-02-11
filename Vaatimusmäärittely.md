@@ -1,6 +1,3 @@
-# Me ollaan E3
-
-
 # Dokumentista
 
 Elävä dokumentti, muokataan kurssin edetessä.
