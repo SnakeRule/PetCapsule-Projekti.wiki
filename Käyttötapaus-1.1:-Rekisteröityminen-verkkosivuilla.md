@@ -7,7 +7,7 @@ Laatija Tiia Aarnio.
 **Rekisteröityminen verkkosivuilla**
 
 Rooli 1 Käyttäjä (Persoona 1) 
-Rooli 2 Observation unit (OBU)
+Rooli 2 Palvelin
 
 **Esitiedot/ehdot** Käyttäjällä on käytössään PetCapsule yksikkö ja sen PetKEY -avain sekä verkkoyhteys ja tietokone.
 
