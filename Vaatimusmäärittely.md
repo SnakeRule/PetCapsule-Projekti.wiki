@@ -220,7 +220,6 @@ ohjelmiston osa-alueita/lohkoja?
   * Voidaan viitata linkeillä...
   * Tunnistetut luokkaehdokkaat
 
-"![image not showing](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)"
 
 ### Luokkamalli (Class Diagram)
 
