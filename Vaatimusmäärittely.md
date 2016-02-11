@@ -206,7 +206,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](Rekisteroityminen)
+   * [Rekisteröityminen](Rekisteröityminen)
 
 ### Käyttötapaus 2-1
 
