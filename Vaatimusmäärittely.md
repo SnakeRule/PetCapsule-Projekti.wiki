@@ -124,7 +124,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 * [Valvonnan käynnistäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Valvonnan-k%C3%A4ynnist%C3%A4minen)
 
-* [Sekvenssikaavio aiheesta](https://www.lucidchart.com/publicSegments/view/8bfc0f3b-1b4f-4b47-a616-f27d2389aecb/image.png)
+* [Sekvenssikaavio aiheesta](https://www.lucidchart.com/publicSegments/view/74982ac9-ca5f-470f-a115-585da5067d26/image.png)
 
 ### Käyttötapaus 3-2
 * [Viesti valvonnalta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Viesti-valvonnalta)
