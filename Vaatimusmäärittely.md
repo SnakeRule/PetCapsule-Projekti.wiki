@@ -34,21 +34,18 @@ TODO: explain this
 
 ### Tilaaja
 
-TBD
+PetCapsule
 
 ### Toimittaja
 
-TBD
+PetCapsule 
 
 ### Aikataulu
 
-TBD
+Kurssin aikataulun mukaan
 
-### Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
-### Tunnistetut asiakasprofiilit 
-
-## Asiakasprofiilit (Customer Profiles)
+### Asiakasprofiilit (Customer Profiles)
 
   * [Linkki asiakasprofiiliin 1](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-1)
   * [Linkki asiakasprofiiliin 2](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-2)
@@ -59,8 +56,6 @@ TBD
   * [Linkki asiakasprofiiliin 7](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-7)
   * [Linkki asiakasprofiiliin 8](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-8)
   * [Linkki asiakasprofiiliin 9](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-9)
-
-### Sidosryhmät (Stakeholders)
 
 ## Sidosryhmäkartta (Stakeholder map)
 
@@ -73,7 +68,6 @@ Soon™
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
   *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
@@ -177,10 +171,6 @@ ohjelmiston osa-alueita/lohkoja?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-## Käyttötapaukset
-
-### Tärkeimmät käyttötapaukset kuvana
-
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
@@ -235,7 +225,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 # Käyttöliittymä prototyyppi
 
-
 ### Prototyypin esittely
 
    * Linkit prototyyppi ympäristöön
@@ -247,19 +236,14 @@ ohjelmiston osa-alueita/lohkoja?
   * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
   * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
   
-
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
    * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
-
-
-
 
 ### Luokkaehdokkaat (Class proposal)
 
   * Yleensä osa tarkempaa suunnittelua
   * Voidaan viitata linkeillä...
-
   * Tunnistetut luokkaehdokkaat
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
@@ -292,12 +276,10 @@ ohjelmiston osa-alueita/lohkoja?
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
-
 ##  Julkaisusuunnitelma ja priorisointi
 
 Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
-
 
 Toiminnallisuudet ja toteuttamisjärjestys
 
@@ -307,20 +289,15 @@ Toiminnallisuudet ja toteuttamisjärjestys
   * Ominaisuus 2 - Syyskuu 2019
   *     
 
-
 ### Priorisointi 
 
-
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
 
 ## Standardit ja lähteet
 
   * ISTQB
   * IPMA
   * etc..
-
-
 
 # Lähteet
 
