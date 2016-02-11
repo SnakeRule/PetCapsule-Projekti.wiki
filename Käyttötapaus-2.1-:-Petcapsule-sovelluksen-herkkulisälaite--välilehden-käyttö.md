@@ -2,16 +2,24 @@
 
 Laatija Jere Valtanen.
 
-10.2 / Versio 1 Prosessin kuvaus Petcapsule sovelluksen herkkulisälaite -välilehden käyttö
+10.2 / Versio 1
 
-rooli 1 Käyttäjä (Profiili1) rooli 2 Observation unit (OBU)
+Petcapsule sovelluksen herkkulisälaite -välilehden käyttö
 
-Esitiedot/ehdot Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule yksikkönsä ja asentanut siihen herkkuautomaatti -lisälaitteen. Käyttäjä on kirjautunut PetCapsule palveluun verkkosivuilta tai mobiililaitteesta
+Rooli 1 Käyttäjä (Profiili1) 
+Rooli 2 Observation unit (OBU)
 
+**Esitiedot/ehdot**
+Käyttäjä on luonut tunnukset PetCapsule -palveluun, ostanut oman PetCapsule yksikkönsä ja asentanut siihen herkkuautomaatti -lisälaitteen. Käyttäjä on kirjautunut PetCapsule palveluun verkkosivuilta tai mobiililaitteesta
+
+**Kuvaus**
 Käyttäjä valitsee sovelluksesta herkkulisälaite -välilehden
 Käyttäjä saa eteensä näytön, josta löytyy herkkujen määrä sekä herkun antonäppäin
-Poikkeukset P1 Käyttäjä valitsee väärän välilehden ja joutuu palaamaan taaksepäin.
 
-Lopputulos Käyttäjä pääsee sovelluksessa herkkulisälaite -välilehdelle
+**Poikkeukset **
+P1 Käyttäjä valitsee väärän välilehden ja joutuu palaamaan taaksepäin.
 
-*Käyttötiheys * Välilehdellä käydään 0-10 kertaa päivässä
+**Lopputulos **
+Käyttäjä pääsee sovelluksessa herkkulisälaite -välilehdelle
+
+**Käyttötiheys** Välilehdellä käydään 0-10 kertaa päivässä
