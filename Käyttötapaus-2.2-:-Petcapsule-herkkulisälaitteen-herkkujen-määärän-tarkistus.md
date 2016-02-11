@@ -1,4 +1,4 @@
-![Use Case 2](https://www.lucidchart.com/publicSegments/view/d47ae7cb-39b9-4a66-bc1c-141eb84a3c7c/image.png)
+![Use Case 2](https://www.lucidchart.com/publicSegments/view/b8bf6d32-c7a0-43c7-a085-97df72465d72/image.png)
 
 **Laatija Jere Valtanen.**
 
