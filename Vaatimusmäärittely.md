@@ -94,6 +94,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### Käyttötapaus 1-1
 
    * [Rekisteröityminen verkkosivuilla](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.1:-Rekister%C3%B6ityminen-verkkosivuilla)
+   * [Sekvenssikaavio tästä käyttötapauksesta](https://www.lucidchart.com/publicSegments/view/d6a823cf-56c2-4f3c-bacb-f198717032a5/image.png)
 
 ### Käyttötapaus 1-2
 
