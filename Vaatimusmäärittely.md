@@ -155,10 +155,10 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1-2
 
-*[Rekisteröityminen puhelinsovelluksessa](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.2:-Rekister%C3%B6ityminen-puhelinsovelluksessa)
+* [Rekisteröityminen puhelinsovelluksessa](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.2:-Rekister%C3%B6ityminen-puhelinsovelluksessa)
 
 ### Käyttötapaus 1-3
-*[Käyttäjän tietojen asettaminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.3:-K%C3%A4ytt%C3%A4j%C3%A4n-tietojen-asettaminen)
+* [Käyttäjän tietojen asettaminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.3:-K%C3%A4ytt%C3%A4j%C3%A4n-tietojen-asettaminen)
 
 ### Käyttötapaus 2-1
 
@@ -174,13 +174,13 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 3-1
 
-*[Valvonnan käynnistäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Valvonnan-k%C3%A4ynnist%C3%A4minen)
+* [Valvonnan käynnistäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.1-Valvonnan-k%C3%A4ynnist%C3%A4minen)
 
 ### Käyttötapaus 3-2
-*[Viesti valvonnalta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Viesti-valvonnalta)
+* [Viesti valvonnalta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.2-Viesti-valvonnalta)
 
 ### Käyttötapaus 3-3
-*[Valvonnan asetusten määrittäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.3-Valvonnan-asetusten-m%C3%A4%C3%A4ritt%C3%A4minen)
+* [Valvonnan asetusten määrittäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-3.3-Valvonnan-asetusten-m%C3%A4%C3%A4ritt%C3%A4minen)
 
 ## Riskit  (Risks)
 
