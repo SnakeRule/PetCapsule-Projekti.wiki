@@ -96,10 +96,15 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](Profiili 1)
-  * [Linkki asiakasprofiiliin 2](Profiili 2)
-  * [Linkki asiakasprofiiliin 3](Profiili 3)
-
+  * [Linkki asiakasprofiiliin 1](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-1)
+  * [Linkki asiakasprofiiliin 2](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-2)
+  * [Linkki asiakasprofiiliin 3](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-3)
+* [Linkki asiakasprofiiliin 4](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-4)
+* [Linkki asiakasprofiiliin 5](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-5)
+* [Linkki asiakasprofiiliin 6](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-6)
+* [Linkki asiakasprofiiliin 7](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-7)
+* [Linkki asiakasprofiiliin 8](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-8)
+* [Linkki asiakasprofiiliin 9](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Asiakasprofiili-9)
 
 ## Sidosryhmäkartta (Stakeholder map)
 
