@@ -4,7 +4,7 @@ Laatija Tiia Aarnio.
 
 11.2.2016 / Versio 1
 
-Rekisteröityminen verkkosivuilla
+**Rekisteröityminen verkkosivuilla**
 
 Rooli 1 Käyttäjä (Persoona 1) 
 Rooli 2 Observation unit (OBU)
