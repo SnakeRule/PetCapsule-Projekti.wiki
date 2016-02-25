@@ -17,8 +17,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjänä haluan, että lisälaite -välilehti on helposti löydettävissä
+
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -28,13 +28,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Lisälaitteen tulee olla liitettynä OBUun.
+* Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Yhteyden muodostaminen lisälaitteeseen saa kestää < 10s
 
 ### Ominaisuuteen liittyvät rajaukset
 
