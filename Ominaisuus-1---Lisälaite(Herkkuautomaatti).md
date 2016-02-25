@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Lisälaite(Herkkuautomaatti)
 
 * Ominaisuuden vastuuhenkilö: Jere Valtanen
 * Status (Hyväksytty)
