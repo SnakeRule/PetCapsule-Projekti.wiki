@@ -138,6 +138,8 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
+### Tunnistetut ominaisuudet
+
 ### Ominaisuus 1-n
 
   * Kuvaus
