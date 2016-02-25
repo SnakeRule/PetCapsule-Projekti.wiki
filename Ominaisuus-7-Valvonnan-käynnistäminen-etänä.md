@@ -37,9 +37,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Sovellus ja nettisivu
 * Serverit
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
 ### Testauksessa huomioitavaa:
 
@@ -48,3 +45,5 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 
 ### Aikataulu/Roadmap
+
+* TBA
