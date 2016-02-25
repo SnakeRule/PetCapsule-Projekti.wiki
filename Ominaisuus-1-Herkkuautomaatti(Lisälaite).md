@@ -18,6 +18,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan, että lisälaite -välilehti on helposti löydettävissä
+* Käyttäjänä haluan tietää kuinka paljon herkkuja lisälaitteessa on
+* Käyttäjänä haluan määrittää kuinka paljon herkkuja annan lemmikilleni
 
 #3
 
@@ -29,19 +31,20 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Lisälaitteen tulee olla liitettynä OBUun.
-* Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella
-* Herkkulisälaitteen tulee pystyä määrittämään herkkujen määrän
-* Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä
+* Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella.
+* Herkkulisälaitteen tulee pystyä määrittämään herkkujen määrän.
+* Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä.
+* Annettavien herkkujen määrä tulee pystyä määrittämään.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Yhteyden muodostaminen lisälaitteeseen saa kestää < 10s
-* Herkkujen määrä tulee pystyä määrittämään 10g tarkkuudella
+* Yhteyden muodostaminen lisälaitteeseen saa kestää < 10s.
+* Herkkujen määrä tulee pystyä määrittämään 10g tarkkuudella.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Käyttäjällä tulee olla herkkuautomaatti -lisälaite
-* Käyttäjän tulee olla kirjautuneena PetCapsule palveluun mobiiliapplikaation tai verkkosivujen kautta
+* Käyttäjällä tulee olla herkkuautomaatti -lisälaite.
+* Käyttäjän tulee olla kirjautuneena PetCapsule palveluun mobiiliapplikaation tai verkkosivujen kautta.
 
 ### Testauksessa huomioitavaa:
 
