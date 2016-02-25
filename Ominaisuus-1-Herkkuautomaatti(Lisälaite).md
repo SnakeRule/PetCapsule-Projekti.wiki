@@ -1,4 +1,4 @@
-# Ominaisuus Lisälaite(Herkkuautomaatti)
+# Ominaisuus (Herkkuautomaatti)Lisälaite
 
 * Ominaisuuden vastuuhenkilö: Jere Valtanen
 * Status (Hyväksytty)
@@ -48,7 +48,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 
 ### Aikataulu/Roadmap
-
 
 
 
