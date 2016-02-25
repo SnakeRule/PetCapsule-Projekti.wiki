@@ -1,19 +1,18 @@
 # Ominaisuus XXXXXXX
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Jere Valtanen
+* Status (Hyväksytty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Herkkuautomaatti on lisälaite, jonka käyttäjä voi ostaa antaakseen lemmikilleen herkkuja etänä. Automaattia ohjataan puhelinapplikaation tai verkkosivujen herkkulisälaite -välilehdeltä. 
 
 
 ### Käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+* [Use Case 2.1 : Petcapsule sovelluksen herkkulisälaite välilehden käyttö](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.1-:-Petcapsule-sovelluksen-herkkulis%C3%A4laite--v%C3%A4lilehden-k%C3%A4ytt%C3%B6)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
