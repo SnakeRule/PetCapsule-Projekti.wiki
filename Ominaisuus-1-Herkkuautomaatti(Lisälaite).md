@@ -37,13 +37,13 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* Käyttäjällä tulee olla herkkuautomaatti -lisälaite
+* Käyttäjän tulee olla kirjautuneena PetCapsule palveluun mobiiliapplikaation tai verkkosivujen kautta
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* Lisälaite on tehtävä lemmikille turvalliseksi
+* Lisälaitetta ei saa olla mahdollista ylitäyttää
 
 
 ### Aikataulu/Roadmap
