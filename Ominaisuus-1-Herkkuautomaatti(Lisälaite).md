@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Herkkuautomaatti on lisälaite, jonka käyttäjä voi ostaa antaakseen lemmikilleen herkkuja etänä. Automaattia ohjataan puhelinapplikaation tai verkkosivujen herkkulisälaite -välilehdeltä. 
+Herkkuautomaatti on lisälaite, jonka käyttäjä voi ostaa antaakseen lemmikilleen herkkuja etänä. Automaattia ohjataan puhelinapplikaation tai verkkosivujen herkkulisälaite -välilehdeltä. Automaatti tarkastaa herkkujen määrän ja ilmoittaa sen käyttäjälle ennen kuin käyttäjä voi antaa herkun.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -30,10 +30,13 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Lisälaitteen tulee olla liitettynä OBUun.
 * Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella
+* Herkkulisälaitteen tulee pystyä määrittämään herkkujen määrän
+* Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Yhteyden muodostaminen lisälaitteeseen saa kestää < 10s
+* Herkkujen määrä tulee pystyä määrittämään 10g tarkkuudella
 
 ### Ominaisuuteen liittyvät rajaukset
 
