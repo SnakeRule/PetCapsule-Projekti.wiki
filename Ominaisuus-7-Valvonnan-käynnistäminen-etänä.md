@@ -1,7 +1,7 @@
 # Ominaisuus Valvonnan käynnistäminen etänä
 
 * Ominaisuuden vastuuhenkilö: Lauri Moilanen
-* Status Ehdotus
+* Status: Ehdotus
 
 ### Kuvaus
 
@@ -17,7 +17,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan päästä valvomaan lemmikkiäni missä ja milloin vain ja että se tapahtuu helposti!_
-* _Ylläpitäjänä haluan, että valvonta on tietoturvallista_
+* _Ylläpitäjänä haluan, että kirjautuminen on tietoturvallista_
 
 
 ### Käyttöliittymänäkymä/mock
@@ -29,12 +29,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä tietää tunnuksensa ja salasanansa
-* Käyttäjä ei ihan ole ihan vitun tyhmä
+* Käyttäjä osaa käyttää tietokonetta tai puhelinta
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* On sovellus ja nettisivu
+* Sovellus ja nettisivu
 * Serverit
 
 ### Ominaisuuteen liittyvät rajaukset
