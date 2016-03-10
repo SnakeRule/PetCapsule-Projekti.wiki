@@ -12,7 +12,7 @@ Rekisteröityminen luo käyttäjälle henkilökohtaisen tunnuksen, jonka avulla 
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case](Käyttötapaus 1.1: Rekisteröityminen verkkosivuilla)
+* [Use Case](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.1:-Rekister%C3%B6ityminen-verkkosivuilla)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
