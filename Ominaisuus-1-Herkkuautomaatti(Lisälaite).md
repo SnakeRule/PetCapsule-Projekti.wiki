@@ -23,7 +23,10 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://imgur.com/RL5OEdS)
+![](http://imgur.com/ygpgL9G)
+![](http://imgur.com/hobn3BC)
+[http://imgur.com/a/0TaIb](Linkki kaikkiin mockisivuihin)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
