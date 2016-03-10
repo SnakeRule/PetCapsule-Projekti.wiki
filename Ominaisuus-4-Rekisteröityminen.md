@@ -23,7 +23,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Käyttöliittymänäkymä/mock
 
 
-![](http://i.imgur.com/h2RhbH7.png) ![](http://i.imgur.com/uxn1MI7.png)
+![](http://i.imgur.com/h2RhbH7.png) ![](http://i.imgur.com/wIMrQO1.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
