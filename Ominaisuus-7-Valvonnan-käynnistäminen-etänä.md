@@ -23,6 +23,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Käyttöliittymänäkymä/mock
 
 ![](http://i.imgur.com/fWHJtkL.png)
+[FluidUI](https://www.fluidui.com/editor/live/preview/p_NtPBLyXR0pfSX5GJZ2ffqZRIRtRyXFBZ.1457610359037)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
