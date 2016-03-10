@@ -1,4 +1,4 @@
-# Ominaisuus 4 - Rekisteröityminen
+# Ominaisuus 5 - Käyttäjän tietojen asettaminen
 
 * Ominaisuuden vastuuhenkilö: Tiia Aarnio
 * Hyväksytty
