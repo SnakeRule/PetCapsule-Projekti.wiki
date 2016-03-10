@@ -10,9 +10,9 @@ Rekisteröityminen luo käyttäjälle henkilökohtaisen tunnuksen, jonka avulla 
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.1:-Rekister%C3%B6ityminen-verkkosivuilla)
+* [Käyttötapaus](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.1:-Rekister%C3%B6ityminen-verkkosivuilla)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
@@ -37,13 +37,13 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Käyttäjällä täytyy olla käytössään joko sähköpostiosoite tai facebook-tili
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+
 
 
 ### Aikataulu/Roadmap
