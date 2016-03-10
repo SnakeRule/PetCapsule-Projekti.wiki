@@ -12,7 +12,7 @@ Rekisteröityminen luo käyttäjälle henkilökohtaisen tunnuksen, jonka avulla 
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case](link to use case)
+* [Use Case](Käyttötapaus 1.1: Rekisteröityminen verkkosivuilla)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
