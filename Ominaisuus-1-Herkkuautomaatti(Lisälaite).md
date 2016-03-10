@@ -23,9 +23,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](http://imgur.com/RL5OEdS)
-![](http://imgur.com/ygpgL9G)
-![](http://imgur.com/hobn3BC)
+![](http://imgur.com/RL5OEdS.png)
+![](http://imgur.com/ygpgL9G.png)
+![](http://imgur.com/hobn3BC.png)
 [http://imgur.com/a/0TaIb](Linkki kaikkiin mockisivuihin)
 
 
