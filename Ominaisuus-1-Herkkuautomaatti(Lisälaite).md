@@ -36,6 +36,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella.
 * Herkkulisälaitteen tulee pystyä määrittämään herkkujen määrä.
 * Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä.
+* Herkkulisälaitteen tulee ilmoittaa käyttäjälle tilansa (Toiminnassa/Ei toiminnassa)
 * Annettavien herkkujen määrä tulee pystyä määrittämään.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
