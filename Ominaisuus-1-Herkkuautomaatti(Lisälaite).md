@@ -42,7 +42,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * 1. Yhteyden muodostaminen lisälaitteeseen saa kestää < 10s.
-* 2. Herkkujen määrä tulee pystyä määrittämään 10g tarkkuudella.
+* 2. Herkkujen määrä tulee pystyä määrittämään 5g tarkkuudella.
 
 ### Ominaisuuteen liittyvät rajaukset
 
