@@ -14,7 +14,7 @@ Tarkista, että rekisteröitymisen yhteydessä lähtevä vahvistuslinkki lähtee
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että vahvistuslinkki saapuu haluttuun sähköpostiosoitteeseen minuutin sisällä.
+Tarkistetaan, että vahvistuslinkki saapuu haluttuun sähköpostiosoitteeseen minuutin sisällä.
 
 ### Linkit
 
