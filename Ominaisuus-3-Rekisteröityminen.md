@@ -1,4 +1,4 @@
-# Ominaisuus 4 - Rekisteröityminen
+# Ominaisuus 3 - Rekisteröityminen
 
 * Ominaisuuden vastuuhenkilö: Tiia Aarnio
 * Hyväksytty
