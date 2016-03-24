@@ -29,15 +29,22 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä tietää tunnuksensa ja salasanansa
-* Käyttäjä osaa käyttää tietokonetta tai puhelinta
-
+* PetCapsulen täytyy olla yhteydessä Internettiin
+* Valvonnan voi käynnistää puhelimella
+* Valvonnan voi käynnistää nettisivun kautta
+* OBU:ssa olevan kameran täytyy näyttää videokuvaa
+* Käyttäjällä täytyy olla mahdollisuus määritellä asetuksia
+* OBU:n täytyy lähettää käyttäjälle viestejä käyttäjän asettamien asetusten mukaisesti
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Sovellus ja nettisivu
-* Serverit
+* Yhteyden muodostaminen saa kestää <5s
+* Viestien lähettäminen täytyy tapahtua välittömästi
 
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Käyttäjällä täytyy olla internet-yhteys
+* Käyttäjällä täytyy olla puhelinapplikaatio tai pääsy nettisivulle
 
 ### Testauksessa huomioitavaa:
 
