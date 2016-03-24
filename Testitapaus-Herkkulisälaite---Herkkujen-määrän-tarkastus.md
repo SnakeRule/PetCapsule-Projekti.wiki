@@ -47,5 +47,5 @@ esim.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Herkkujen määrä ilmoitetaan +- 5g tarkkuujella 
+FAIL Herkkujen määrän epätarkkuus on > +-5g
