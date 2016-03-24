@@ -23,7 +23,7 @@ Tarkistetaan, että ohjelmisto osaa määrittää lisättyjen herkkujen määrä
   * Vaatimus: [Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä.](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-1-Herkkuautomaatti(Lis%C3%A4laite))
    
   * Käyttötapaus: [Petcapsule herkkulisälaitteen herkkujen määärän tarkistus](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.2-:-Petcapsule-herkkulis%C3%A4laitteen-herkkujen-m%C3%A4%C3%A4%C3%A4r%C3%A4n-tarkistus)
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [Ominaisuus 1 Herkkuautomaatti(Lisälaite)](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-1-Herkkuautomaatti(Lis%C3%A4laite))
 
 ### Alkutilanne (Pre-state): 
 
