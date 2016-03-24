@@ -6,6 +6,7 @@
 
 ### Päivityshistoria
 
+* versio 1.0 - 24.03.2016 - Tiia Aarnio - testitapaus hyväksytty
 * versio 0.1 - 24.03.2016 - Jere Valtanen - testitapaus luotu
 
 ### Testin kuvaus
@@ -42,8 +43,7 @@ esim
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+ - Herkut määrittyivät jokaisella testikerralla oikealla tarkkuudella
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
