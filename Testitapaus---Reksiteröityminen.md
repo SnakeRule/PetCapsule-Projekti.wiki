@@ -28,8 +28,7 @@ Palvelu saavutettavissa, ajanmittaus mahdollista.
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+Toista seuraavat testiaskeleet 
  1. Täytä testitunnukesen tiedot rekisteröitymislomakkeeseen.
  2. Mittaa sähköpostin lähetykseen/saapumiseen kuluva aika.
  3. Varmista vahvistuslinkin toimivuus.
