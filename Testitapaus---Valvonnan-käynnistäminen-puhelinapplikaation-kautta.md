@@ -24,13 +24,13 @@ Tarkistetaan puhelinapplikaation ja OBU:n välinen toiminta.
 
 ### Alkutilanne (Pre-state): 
 
-Käyttäjä on kirjautunut PetCapsule-palveluun ja on yhteydessä internetiin.
+Käyttäjä on kirjautunut PetCapsule-palveluun ja on yhteydessä internetiin. Käyttäjä on myös asettanut valvonta-asetukset.
 
 ### Testiaskeleet (Test Steps)
 
  1. Käyttäjä menee "Valvonta" osioon PetCapsule-applikaatiossa
  2. Käyttäjä painaa "Aloita Valvonta"
- 3. Käyttäjä saa viestejä OBU:lta säätämiensä asetusten mukaisesti
+ 3. Käyttäjä saa ilmoituksia OBU:lta säätämiensä asetusten mukaisesti
 
 ### Huomioitava testin aikana
 
