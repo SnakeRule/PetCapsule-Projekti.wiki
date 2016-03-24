@@ -47,5 +47,5 @@ Toista seuraavat testiaskeleet
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
- PASS Vahvistuslinkin saapumiseen kului aikaa < 1 minuutti
- FAIL Vahvistuslinkin saapumiseen kului aikaa  > 1 minuutti
+ - PASS Vahvistuslinkin saapumiseen kului aikaa < 1 minuutti
+ - FAIL Vahvistuslinkin saapumiseen kului aikaa  > 1 minuutti
