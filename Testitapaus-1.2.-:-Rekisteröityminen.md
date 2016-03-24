@@ -18,7 +18,7 @@ Tarkistetaan, että facebookilla rekisteröitymisen linkki ohjaa facebookin logi
 
 ### Linkit
 
-  * Vaatimus: [Sähköpostin vahvistuslinkki](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-4-Rekister%C3%B6ityminen) Rekisteröityminen on mahdollista pelkällä facebook-tilillä
+  * Vaatimus: [Facebookilla rekisteröityminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-4-Rekister%C3%B6ityminen) Rekisteröityminen on mahdollista pelkällä facebook-tilillä
   * Käyttötapaus: [Rekisteröityminen puhelimella](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.2:-Rekister%C3%B6ityminen-puhelinsovelluksessa)
   * Ominaisuus: [Rekisteröityminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-4-Rekister%C3%B6ityminen)
 
