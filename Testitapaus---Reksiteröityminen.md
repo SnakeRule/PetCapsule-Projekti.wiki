@@ -18,7 +18,7 @@ esim: Tarkistetaan, että vahvistuslinkki lähtee haluttuun sähköpostiosoittee
 
 ### Linkit
 
-  * Vaatimus: [Sähköpostin vahvistuslinkki](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-4-Rekister%C3%B6ityminen) Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [Sähköpostin vahvistuslinkki](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-4-Rekister%C3%B6ityminen) Annettuun sähköpostiin saapuu rekisteröitymisen vahvistus minuutin sisällä.
   * Käyttötapaus: [Rekisteröityminen puhelimella](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.2:-Rekister%C3%B6ityminen-puhelinsovelluksessa)
   * Ominaisuus: [Rekisteröityminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-4-Rekister%C3%B6ityminen)
 
