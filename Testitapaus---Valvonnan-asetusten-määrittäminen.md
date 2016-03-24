@@ -34,7 +34,6 @@ Käyttäjä on kirjautunut PetCapsule-palveluun ja on yhteydessä internetiin.
 
 ### Huomioitava testin aikana
 
-esim
  * *Huomioi:* Asetusten välittäminen OBU:lle
  * *Huomioi:* OBU:n lähettämät viestit
 
