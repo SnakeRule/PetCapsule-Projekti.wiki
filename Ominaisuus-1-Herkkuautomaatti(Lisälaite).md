@@ -17,9 +17,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että lisälaite -välilehti on helposti löydettävissä
-* Käyttäjänä haluan tietää kuinka paljon herkkuja lisälaitteessa on
-* Käyttäjänä haluan määrittää kuinka paljon herkkuja annan lemmikilleni
+* 1. Käyttäjänä haluan, että lisälaite -välilehti on helposti löydettävissä
+* 2. Käyttäjänä haluan tietää kuinka paljon herkkuja lisälaitteessa on
+* 3. Käyttäjänä haluan määrittää kuinka paljon herkkuja annan lemmikilleni
 
 ### Käyttöliittymänäkymä/mock
 
@@ -32,27 +32,27 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-[ID 1] * Lisälaite tulee olla liitettynä OBUun.
-[ID 2] * Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella.
-* Herkkulisälaitteen tulee pystyä määrittämään herkkujen määrä.
-* Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä.
-* Herkkulisälaitteen tulee ilmoittaa käyttäjälle tilansa (Toiminnassa/Ei toiminnassa)
-* Annettavien herkkujen määrä tulee pystyä määrittämään.
+* 1. Lisälaite tulee olla liitettynä OBUun.
+* 2. Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella.
+* 3. Herkkulisälaitteen tulee pystyä määrittämään herkkujen määrä.
+* 4. Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä.
+* 5. Herkkulisälaitteen tulee ilmoittaa käyttäjälle tilansa (Toiminnassa/Ei toiminnassa)
+* 6. Annettavien herkkujen määrä tulee pystyä määrittämään.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Yhteyden muodostaminen lisälaitteeseen saa kestää < 10s.
-* Herkkujen määrä tulee pystyä määrittämään 10g tarkkuudella.
+* 1. Yhteyden muodostaminen lisälaitteeseen saa kestää < 10s.
+* 2. Herkkujen määrä tulee pystyä määrittämään 10g tarkkuudella.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Käyttäjällä tulee olla herkkuautomaatti -lisälaite.
-* Käyttäjän tulee olla kirjautuneena PetCapsule palveluun mobiiliapplikaation tai verkkosivujen kautta.
+* 1. Käyttäjällä tulee olla herkkuautomaatti -lisälaite.
+* 2. Käyttäjän tulee olla kirjautuneena PetCapsule palveluun mobiiliapplikaation tai verkkosivujen kautta.
 
 ### Testauksessa huomioitavaa:
 
-* Lisälaite on tehtävä lemmikille turvalliseksi
-* Lisälaitetta ei saa olla mahdollista ylitäyttää
+* 1. Lisälaite on tehtävä lemmikille turvalliseksi
+* 2. Lisälaitetta ei saa olla mahdollista ylitäyttää
 
 
 ### Aikataulu/Roadmap
