@@ -16,7 +16,7 @@ Tarkista että herkkujen tarkastettu ja ilmoitettu määrä on oikein viiden gra
 
 ### Testin tavoite
 
-Tarkistetaan, että ohjelmisto osaa määrittää lisättyjen herkkujen määrän oikein. Herkkujen määrä testataan tyhjänä, puolitäytenä ja täynnä. Tarkastetaan käyttäjärajapinnasta
+Tarkistetaan, että ohjelmisto osaa määrittää lisättyjen herkkujen määrän oikein. Herkkujen määrä testataan tyhjänä, 25% täynnä, puolitäytenä, 75% täynnä ja täynnä. Tarkastetaan käyttäjärajapinnasta
 
 ### Linkit
 
@@ -27,14 +27,13 @@ Tarkistetaan, että ohjelmisto osaa määrittää lisättyjen herkkujen määrä
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+PetCapsule -yksikkö asennettuna ja toimintavalmiina, Herkkulisälaite asennettuna, PetCapsule palveluun luotu kirjautumistunnukset ja palveluun on kirjauduttu.
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
+Toista seuraavat testiaskeleet herkkumäärillä 0%, 25%, 50%, 75% ja 100%
+ 1. Siirry herkkulisälaite -välilehteen
+ 2. Tarkasta herkkujen ilmoitettu painoarvo (Sallittu heittu +- 5 grammaa)
  3. Kirjaudu ulos palvelusta
 
 ### Huomioitava testin aikana
