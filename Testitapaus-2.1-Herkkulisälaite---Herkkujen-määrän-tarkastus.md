@@ -37,7 +37,6 @@ Toista seuraavat testiaskeleet herkkumäärillä 0%, 25%, 50%, 75% ja 100%
 
 ### Huomioitava testin aikana
 
-esim
  * *Huomioi:* esim. Herkkulisälaite -välilehti ilmoittaa onko lisälaite kytkettynä
  * *Huomioi:* esim. Herkkujen määrän ilmoittaminen käyttäjälle ei saa kestää > 10s
 
