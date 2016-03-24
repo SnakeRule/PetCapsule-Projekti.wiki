@@ -32,8 +32,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Lisälaite tulee olla liitettynä OBUun.
-* Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella.
+[ID 1] * Lisälaite tulee olla liitettynä OBUun.
+[ID 2] * Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella.
 * Herkkulisälaitteen tulee pystyä määrittämään herkkujen määrä.
 * Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä.
 * Herkkulisälaitteen tulee ilmoittaa käyttäjälle tilansa (Toiminnassa/Ei toiminnassa)
