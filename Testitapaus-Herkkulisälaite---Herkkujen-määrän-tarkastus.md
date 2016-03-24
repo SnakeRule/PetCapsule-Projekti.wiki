@@ -39,9 +39,8 @@ Toista seuraavat testiaskeleet herkkumäärillä 0%, 25%, 50%, 75% ja 100%
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* esim. Herkkulisälaite -välilehti ilmoittaa onko lisälaite kytkettynä
+ * *Huomioi:* esim. Herkkujen määrän ilmoittaminen käyttäjälle ei saa kestää > 10s
 
 ### Testin lopputilanne (End-State)
 
