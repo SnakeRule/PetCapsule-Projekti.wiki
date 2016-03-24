@@ -29,7 +29,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Kättäjä täyttää rekisteröintilomakkeeseen nimimerkin, sähköpostin sekä salasanan ja halutessaan PetKEYn.
-* Annettuun sähköpostiin lähtee rekisteröitymisen vahvistus.
+* Annettuun sähköpostiin saapuu rekisteröitymisen vahvistus minuutin sisällä.
 * Rekisteröityminen on mahdollista myös pelkällä facebook-tilillä
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
