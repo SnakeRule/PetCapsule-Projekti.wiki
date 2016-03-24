@@ -6,8 +6,6 @@
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
 * versio 0.1 - 24.03.2016 - Jere Valtanen - testitapaus luotu
 
 ### Testin kuvaus
