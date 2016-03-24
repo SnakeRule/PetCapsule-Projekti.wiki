@@ -19,7 +19,7 @@ esim: Tarkistetaan, että vahvistuslinkki lähtee haluttuun sähköpostiosoittee
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
+  * Käyttötapaus: [Rekisteröityminen verkkosivuilla](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-1.1:-Rekister%C3%B6ityminen-verkkosivuilla)
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
