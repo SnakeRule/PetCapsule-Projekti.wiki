@@ -21,9 +21,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Käyttäjänä haluan tietää kuinka paljon herkkuja lisälaitteessa on
 * Käyttäjänä haluan määrittää kuinka paljon herkkuja annan lemmikilleni
 
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
