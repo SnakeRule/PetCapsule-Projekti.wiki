@@ -5,7 +5,7 @@ Elävä dokumentti, muokataan kurssin edetessä.
 
 ## PetCapsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero 1.00
+Dokumentin versionumero 1.56
 
 ### Materiaalin luokittelu
 
