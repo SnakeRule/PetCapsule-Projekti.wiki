@@ -53,5 +53,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * 1. Lisälaite on tehtävä lemmikille turvalliseksi
 * 2. Lisälaitetta ei saa olla mahdollista ylitäyttää
-
+* [Testitapaus 2.1 : Herkkulisälaite Herkkujen määrän tarkastus](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Testitapaus-2.1-:-Herkkulis%C3%A4laite---Herkkujen-m%C3%A4%C3%A4r%C3%A4n-tarkastus)
+* [Testitapaus 2.2 : Herkkulisälaitteen toimintatilan ilmoitus](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Testitapaus-2.2-:-Herkkulis%C3%A4laitteen-toimintatilan-ilmoitus)
 
