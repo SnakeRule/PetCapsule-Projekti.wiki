@@ -55,5 +55,4 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * 2. Lisälaitetta ei saa olla mahdollista ylitäyttää
 
 
-### Aikataulu/Roadmap
 
