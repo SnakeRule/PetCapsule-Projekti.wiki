@@ -142,23 +142,23 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Ominaisuudet
 
-* Ominaisuus 1 *
+** Ominaisuus 1 **
 
 [Herkkuautomaatti](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-1-Herkkuautomaatti(Lis%C3%A4laite))
 
-### Ominaisuus 2
+** Ominaisuus 2 **
 
 [Yksikön runko](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-2-PetCapsule-yksik%C3%B6n-runko)
 
-### Ominaisuus 3
+** Ominaisuus 3 **
 
 [Rekisteröityminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-3-Rekister%C3%B6ityminen)
 
-### Ominaisuus 4
+** Ominaisuus 4 **
 
 [Käyttäjän tietojen asettaminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-4-K%C3%A4ytt%C3%A4j%C3%A4n-tietojen-asettaminen)
 
-### Ominaisuus 5
+** Ominaisuus 5 **
 
 [Valvonnan käynnistäminen etänä](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-5-Valvonnan-k%C3%A4ynnist%C3%A4minen-et%C3%A4n%C3%A4)
 
