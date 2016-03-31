@@ -26,8 +26,7 @@ Dokumentissa kuvataan PetCapsule-ohjelmiston ja laitteen vaatimusmäärittelyjä
 
 ### Tuote/palvelukuvaus
 
-PetCapsule on eläinboksi millä on monia eri ominaisuuksia.
-TODO: explain this
+PetCapsule on eläinlaatikko millä on monia eri ominaisuuksia.
 
 ### Tilaaja
 
@@ -58,29 +57,17 @@ Kurssin aikataulun mukaan
 
 ![](https://www.lucidchart.com/publicSegments/view/aa0753af-0223-49e0-87cd-1c2961605aee/image.png)
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
-
-Soon™
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+* Ohjelmisto/palvelu on saatavilla mobiili- ja työpöytäversiona.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+**Ohjelmiston osa-alueita**
+  * OBU
+  * Käyttöliittymä
+  * Rekisteröityminen/kirjautuminen
+  * Lisälaitehallinta
+  * Etäkäyttö
 
 ### Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
@@ -134,9 +121,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+  * Rekisteröityminen
+  * Herkkuautomaatti-lisälaite
+  * Valvonnan käynnistäminen etänä
 
 ### Tunnistetut ominaisuudet
 
