@@ -10,40 +10,32 @@ Petcapsule yksikön runko on kestävistä materiaaleista valmistettu koti lemmik
 
 ### Käyttötapaukset (Use Cases)
 
-Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 2.1 : Petcapsule sovelluksen herkkulisälaite välilehden käyttö](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/K%C3%A4ytt%C3%B6tapaus-2.1-:-Petcapsule-sovelluksen-herkkulis%C3%A4laite--v%C3%A4lilehden-k%C3%A4ytt%C3%B6)
+Käyttötapausta ei saatavilla
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että lisälaite -välilehti on helposti löydettävissä
-* Käyttäjänä haluan tietää kuinka paljon herkkuja lisälaitteessa on
-* Käyttäjänä haluan määrittää kuinka paljon herkkuja annan lemmikilleni
+* Käyttäjänä haluan, että petcapsule yksikkö on kestävä
+* Käyttäjänä haluan, että petcapsule ysikkö ei voi vahingoittaa lemmikkiäni
 
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Lisälaite tulee olla liitettynä OBUun.
-* Lisälaitetta voi ohjata puhelinapplikaatiolla tai verkkoselaimella.
-* Herkkulisälaitteen tulee pystyä määrittämään herkkujen määrä.
-* Herkkulisälaitteen tulee ilmoittaa käyttäjälle herkkujen määrä.
-* Annettavien herkkujen määrä tulee pystyä määrittämään.
+* PetCapsule yksikön tulee kestää vähintään 100kg paino
+* PetCapsule yksikön tulee olla rakennettu turvallisista materiaaleista
+* PetCapsule yksikössä ei saa olla lemmikkiä vahingoittavia teräviä reunoja
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Yhteyden muodostaminen lisälaitteeseen saa kestää < 10s.
-* Herkkujen määrä tulee pystyä määrittämään 10g tarkkuudella.
+* PetCapsule yksikön tulee kestää normaalissa käytössä vähintään kaksi vuotta
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Käyttäjällä tulee olla herkkuautomaatti -lisälaite.
-* Käyttäjän tulee olla kirjautuneena PetCapsule palveluun mobiiliapplikaation tai verkkosivujen kautta.
+Ei rajauksia
 
 ### Testauksessa huomioitavaa:
 
-* Lisälaite on tehtävä lemmikille turvalliseksi
-* Lisälaitetta ei saa olla mahdollista ylitäyttää
+* Yksikön turvallisuus tulee testata huolellisesti
 
 
