@@ -188,7 +188,9 @@ Kurssin aikataulun mukaan
 
 ### Prototyypin esittely (Mockups)
 
-   * Linkit mockeihin TODO
+* [Herkkuautomaatti UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-1-Herkkuautomaatti(Lis%C3%A4laite))
+* [Rekisteröityminen UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-3-Rekister%C3%B6ityminen)
+* [Etävalvonnan käynnistäminen UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-5-Valvonnan-k%C3%A4ynnist%C3%A4minen-et%C3%A4n%C3%A4)
 
 
 
