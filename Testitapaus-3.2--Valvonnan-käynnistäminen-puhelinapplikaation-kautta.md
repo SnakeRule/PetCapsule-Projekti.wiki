@@ -43,7 +43,7 @@ Käyttäjä on kirjautunut PetCapsule-palveluun ja on yhteydessä internetiin. K
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS
-- Valvonta käynnistyi oikeilla asetuksilla.
+* PASS Valvonta käynnistyi oikeilla asetuksilla
+* FAIL Valvonta ei käynnisty oikeilla asetuksilla
 
 
