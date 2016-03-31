@@ -43,5 +43,5 @@ Käyttäjän asettamat asetukset menivät OBU:lle, ja se toimii niiden mukaisest
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS
-* OBU lähettää käyttäjältä viestejä asetusten mukaisesti
+* PASS OBU lähettää käyttäjältä viestejä asetusten mukaisesti
+* FAIL OBU ei lähetä viestejä asetusten mukaisesti
