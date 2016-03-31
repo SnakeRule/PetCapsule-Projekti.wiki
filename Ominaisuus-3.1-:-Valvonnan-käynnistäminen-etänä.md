@@ -50,3 +50,5 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Tietoturva
 * Stabiilius
+* [Testitapaus 3.1 : Valvonnan asetusten määrittäminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Testitapaus-3.1-:-Valvonnan-asetusten-m%C3%A4%C3%A4ritt%C3%A4minen)
+* [Testitapaus 3.2 : Valvonnan käynnistäminen puhelinapplikaation kautta](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Testitapaus-3.2-:-Valvonnan-k%C3%A4ynnist%C3%A4minen-puhelinapplikaation-kautta)
