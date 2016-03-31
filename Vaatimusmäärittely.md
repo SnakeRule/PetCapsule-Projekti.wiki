@@ -160,37 +160,14 @@ Kurssin aikataulun mukaan
 |YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
 |YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
 
 # Käyttöliittymä prototyyppi
 
 ### Prototyypin esittely (Mockups)
 
-* [Herkkuautomaatti UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-1-Herkkuautomaatti(Lis%C3%A4laite))
-* [Rekisteröityminen UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-3-Rekister%C3%B6ityminen)
-* [Etävalvonnan käynnistäminen UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-5-Valvonnan-k%C3%A4ynnist%C3%A4minen-et%C3%A4n%C3%A4)
+* [Herkkuautomaatti UI-mockup]()
+* [Rekisteröityminen UI-mockup]()
+* [Etävalvonnan käynnistäminen UI-mockup]()
 
 
 
