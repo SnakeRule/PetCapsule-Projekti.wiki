@@ -27,7 +27,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ![](http://imgur.com/ygpgL9G.png)
 ![](http://imgur.com/hobn3BC.png)
 
-[Kaikki mockit](http://imgur.com/a/0TaIb)
+[Interaktiivinen Moockup](https://ninjamock.com/s/ZBDMS)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
@@ -53,6 +53,5 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * 1. Lisälaite on tehtävä lemmikille turvalliseksi
 * 2. Lisälaitetta ei saa olla mahdollista ylitäyttää
-
 
 
