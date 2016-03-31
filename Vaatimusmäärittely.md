@@ -142,7 +142,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Ominaisuudet
 
-* Ominaisuus 1*
+* Ominaisuus 1 *
 
 [Herkkuautomaatti](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-1-Herkkuautomaatti(Lis%C3%A4laite))
 
