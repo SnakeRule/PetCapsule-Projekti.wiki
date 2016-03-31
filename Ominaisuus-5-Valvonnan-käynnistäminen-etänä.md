@@ -50,8 +50,3 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Tietoturva
 * Stabiilius
-
-
-### Aikataulu/Roadmap
-
-* TBA
