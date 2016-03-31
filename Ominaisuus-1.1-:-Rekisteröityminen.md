@@ -44,6 +44,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* [Testitapaus 1.1 : Rekisteröityminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Testitapaus-1.1-:-Rekister%C3%B6ityminen)
+* [Testitapaus 1.2. : Rekisteröityminen](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Testitapaus-1.2.-:-Rekister%C3%B6ityminen)
 
 
 
