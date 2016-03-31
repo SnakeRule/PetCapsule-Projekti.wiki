@@ -45,6 +45,3 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 
-
-
-### Aikataulu/Roadmap
