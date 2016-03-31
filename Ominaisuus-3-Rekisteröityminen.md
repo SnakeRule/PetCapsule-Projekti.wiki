@@ -47,7 +47,5 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 
 
-### Aikataulu/Roadmap
-
 
 
