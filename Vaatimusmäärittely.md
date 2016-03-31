@@ -150,24 +150,14 @@ Kurssin aikataulun mukaan
 [Valvonnan käynnistäminen etänä](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-5-Valvonnan-k%C3%A4ynnist%C3%A4minen-et%C3%A4n%C3%A4)
 
 
-## Yleiset vaatimukset (Functional Requirements)
-
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
-
 
 # Käyttöliittymä prototyyppi
 
 ### Prototyypin esittely (Mockups)
 
-* [Herkkuautomaatti UI-mockup]()
-* [Rekisteröityminen UI-mockup]()
-* [Etävalvonnan käynnistäminen UI-mockup]()
+* [Herkkuautomaatti UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-2.1-:-Herkkuautomaatti(Lis%C3%A4laite))
+* [Rekisteröityminen UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-1.1-:-Rekister%C3%B6ityminen)
+* [Etävalvonnan käynnistäminen UI-mockup](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Ominaisuus-3.1-:-Valvonnan-k%C3%A4ynnist%C3%A4minen-et%C3%A4n%C3%A4)
 
 
 
